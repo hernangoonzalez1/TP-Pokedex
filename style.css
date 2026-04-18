@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+
+    background: linear-gradient(to bottom right, #000000, #8b0000);
+}
+
+h1 {
+    text-shadow: 2px 2px 5px black;
+}
+
+.pokedex {
+    background: #e3350d;
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+    color: white;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+   
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: inset;
+    cursor: pointer;
+}
+
+#resultado {
+    background: white;
+    color: black;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+
+#resultado:hover {
+    transform: translateY(-5px);
+}
+
+
+img {
+    width: 100px;
+}
